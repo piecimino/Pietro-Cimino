@@ -34,6 +34,23 @@ body {
     --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
     --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
     --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    --update-banner-height: 0px;
+}
+
+.update-banner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1001;
+    background: linear-gradient(90deg, var(--primary-dark), var(--primary-color));
+    color: #ffffff;
+    text-align: center;
+    padding: 0.55rem 1rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    box-shadow: var(--shadow-sm);
 }
 
 /* Utilità */
@@ -67,7 +84,7 @@ body {
 /* Header e Navigazione */
 .header {
     position: fixed;
-    top: 0;
+    top: var(--update-banner-height);
     width: 100%;
     background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(10px);
@@ -155,7 +172,7 @@ body {
 
 /* Sezione Hero */
 .hero {
-    padding: 120px 0 80px;
+    padding: calc(120px + var(--update-banner-height)) 0 80px;
     background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
     min-height: 100vh;
     display: flex;

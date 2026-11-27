@@ -30,6 +30,10 @@
 </head>
 
 <body>
+    <!-- Banner avviso aggiornamento in alto -->
+    <div class="update-banner" role="status" aria-live="polite">
+        Sito in fase di aggiornamento...
+    </div>
     <!-- Header con navigazione -->
     <header class="header">
         <nav class="navbar">
@@ -529,6 +533,25 @@
 
             window.location.href = `mailto:pietrocimino3@gmail.com?subject=${encodeURIComponent(oggetto)}&body=${encodeURIComponent("Ciao, sono " + nome + " " + cognome + "\n\n" + messaggio)}`;
         }
+
+        function syncUpdateBannerOffset() {
+            const banner = document.querySelector('.update-banner');
+            const header = document.querySelector('.header');
+            const bannerHeight = banner ? banner.offsetHeight : 0;
+
+            document.documentElement.style.setProperty('--update-banner-height', `${bannerHeight}px`);
+
+            if (header) {
+                header.style.top = `${bannerHeight}px`;
+            }
+
+            const headerHeight = header ? header.offsetHeight : 0;
+            document.documentElement.style.scrollPaddingTop = `${bannerHeight + headerHeight + 16}px`;
+        }
+
+        window.addEventListener('DOMContentLoaded', syncUpdateBannerOffset);
+        window.addEventListener('load', syncUpdateBannerOffset);
+        window.addEventListener('resize', syncUpdateBannerOffset);
 
     </script>
 </body>
