@@ -1,8 +1,248 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+<?xml version="1.0" encoding="UTF-8"?> 
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
+<url>
+  <loc>http://github.com/</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fpiecimino%2Fpietro-cimino</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/platform</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/features/copilot</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/features/actions</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/features/code-quality</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/features/codespaces</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/security/advanced-security/code-security</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/security/advanced-security/secret-protection</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/features</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/features/ai</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/marketplace</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/trending</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/open-source/sponsors</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/resources/articles</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/enterprise</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/team</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/enterprise/startups</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/solutions/industry/nonprofits</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/solutions/industry/healthcare</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/solutions/industry/financial-services</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/solutions/industry/manufacturing</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/solutions/industry/government</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/solutions/industry</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/why-github</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/customer-stories</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/solutions/executive-insights</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/trust-center</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/security/advanced-security</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/features/copilot/copilot-business</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/enterprise/premium-support</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/resources</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/resources/events</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/orgs/community/discussions</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/about</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/partners</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>https://github.com/pricing</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=piecimino%2FPietro-Cimino</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino/issues</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino/pulls</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino/actions</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino/projects</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino/security</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino/pulse</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/login?return_to=%2Fpiecimino%2FPietro-Cimino</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino/activity</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
+<url>
+  <loc>http://github.com/piecimino/Pietro-Cimino/forks</loc>
+  <changefreq>monthly</changefreq>
+  <lastmod>2026-11-27</lastmod>
+</url>
 </urlset>
