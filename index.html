@@ -30,9 +30,19 @@
 </head>
 
 <body>
-    <!-- Banner avviso aggiornamento in alto -->
-    <div class="update-banner" role="status" aria-live="polite">
-        Sito in fase di aggiornamento...
+    <div id="update-popup" class="update-modal" role="dialog" aria-modal="true" aria-labelledby="update-modal-title">
+        <div class="update-modal-backdrop" data-close-modal="true"></div>
+        <div class="update-modal-box">
+            <button type="button" class="update-modal-close" aria-label="Chiudi avviso" data-close-modal="true">&times;</button>
+            <div class="update-modal-badge">Avviso</div>
+            <h2 id="update-modal-title" class="update-modal-title">Sito in fase di aggiornamento...</h2>
+            <p class="update-modal-text">
+                Alcune sezioni, immagini o funzionalità potrebbero subire modifiche nei prossimi giorni. Grazie per la pazienza.
+            </p>
+            <button type="button" id="close-update-popup" class="btn btn-primary update-modal-btn">
+                Continua sul sito
+            </button>
+        </div>
     </div>
     <!-- Header con navigazione -->
     <header class="header">
@@ -534,24 +544,36 @@
             window.location.href = `mailto:pietrocimino3@gmail.com?subject=${encodeURIComponent(oggetto)}&body=${encodeURIComponent("Ciao, sono " + nome + " " + cognome + "\n\n" + messaggio)}`;
         }
 
-        function syncUpdateBannerOffset() {
-            const banner = document.querySelector('.update-banner');
-            const header = document.querySelector('.header');
-            const bannerHeight = banner ? banner.offsetHeight : 0;
+        (function () {
+            const modal = document.getElementById('update-popup');
+            const confirmBtn = document.getElementById('close-update-popup');
+            if (!modal) return;
 
-            document.documentElement.style.setProperty('--update-banner-height', `${bannerHeight}px`);
-
-            if (header) {
-                header.style.top = `${bannerHeight}px`;
+            function openUpdateModal() {
+                modal.classList.add('is-open');
+                document.body.style.overflow = 'hidden';
+                if (confirmBtn) confirmBtn.focus();
             }
 
-            const headerHeight = header ? header.offsetHeight : 0;
-            document.documentElement.style.scrollPaddingTop = `${bannerHeight + headerHeight + 16}px`;
-        }
+            function closeUpdateModal() {
+                modal.classList.remove('is-open');
+                document.body.style.overflow = '';
+            }
 
-        window.addEventListener('DOMContentLoaded', syncUpdateBannerOffset);
-        window.addEventListener('load', syncUpdateBannerOffset);
-        window.addEventListener('resize', syncUpdateBannerOffset);
+            window.addEventListener('DOMContentLoaded', openUpdateModal);
+
+            modal.addEventListener('click', (event) => {
+                if (event.target.closest('[data-close-modal="true"]') || event.target === confirmBtn) {
+                    closeUpdateModal();
+                }
+            });
+
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape' && modal.classList.contains('is-open')) {
+                    closeUpdateModal();
+                }
+            });
+        })();
 
     </script>
 </body>
