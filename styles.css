@@ -412,21 +412,44 @@ body {
 }
 
 /* Curriculum: materie e informazioni aggiuntive */
-.subjects { margin-top: 0.75rem; }
+.timeline-content p + p { margin-top: 0.5rem; }
+
+.subjects {
+    margin-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    padding-top: 0.75rem;
+}
 .subjects summary {
+    display: inline-block;
     cursor: pointer;
+    list-style: none;
     color: var(--primary-color);
     font-weight: 600;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.9rem;
+    border: 2px solid var(--primary-color);
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
-.subjects p { margin-top: 0.5rem; font-size: 0.95rem; }
-.timeline-content p + p { margin-top: 0.5rem; }
+.subjects summary::-webkit-details-marker { display: none; }
+.subjects summary::after { content: ' +'; }
+.subjects[open] summary::after { content: ' −'; }
+.subjects summary:hover,
+.subjects[open] summary {
+    background: var(--primary-color);
+    color: white;
+}
+.subjects summary:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+.subjects p { margin-top: 0.75rem; font-size: 0.95rem; }
 
 .resume-extra {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 1.5rem;
-    margin-top: 2rem;
+    margin-top: 3rem;
 }
 .extra-box {
     background: var(--bg-primary);
@@ -434,17 +457,52 @@ body {
     border-radius: 12px;
     padding: 1.5rem;
     box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+.extra-box:hover,
+.extra-box.visible:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-color);
 }
 .extra-box h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
     font-size: 1.15rem;
     color: var(--text-primary);
     margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
 }
-.extra-box h3 i { color: var(--primary-color); margin-right: 0.35rem; }
-.extra-box ul { padding-left: 1.1rem; }
-.extra-box li { margin-bottom: 0.4rem; }
+.extra-box h3 i {
+    flex-shrink: 0;
+    width: 1.75rem;
+    text-align: center;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+}
+.extra-box ul { list-style: none; }
+.extra-box li {
+    position: relative;
+    padding-left: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+.extra-box li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--primary-color);
+}
 .extra-box li,
-.extra-box p { color: var(--text-secondary); }
+.extra-box p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
 
 /* Sezione Progetti */
 .projects {
@@ -858,7 +916,8 @@ body {
 @media (prefers-reduced-motion: no-preference) {
     .project-card,
     .skill-item,
-    .timeline-item {
+    .timeline-item,
+    .extra-box {
         opacity: 0;
         transform: translateY(20px);
         transition: all 0.6s ease;
@@ -866,7 +925,8 @@ body {
 
     .project-card.visible,
     .skill-item.visible,
-    .timeline-item.visible {
+    .timeline-item.visible,
+    .extra-box.visible {
         opacity: 1;
         transform: translateY(0);
     }
