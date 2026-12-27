@@ -411,6 +411,41 @@ body {
     line-height: 1.6;
 }
 
+/* Curriculum: materie e informazioni aggiuntive */
+.subjects { margin-top: 0.75rem; }
+.subjects summary {
+    cursor: pointer;
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+.subjects p { margin-top: 0.5rem; font-size: 0.95rem; }
+.timeline-content p + p { margin-top: 0.5rem; }
+
+.resume-extra {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+.extra-box {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+.extra-box h3 {
+    font-size: 1.15rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+.extra-box h3 i { color: var(--primary-color); margin-right: 0.35rem; }
+.extra-box ul { padding-left: 1.1rem; }
+.extra-box li { margin-bottom: 0.4rem; }
+.extra-box li,
+.extra-box p { color: var(--text-secondary); }
+
 /* Sezione Progetti */
 .projects {
     padding: 80px 0;
