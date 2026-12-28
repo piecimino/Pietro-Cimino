@@ -5,7 +5,7 @@ const POST = [
   //   data: "27 dicembre 2026",
   //   titolo: "Il mio primo post",
   //   testo: "Scrivi qui quello che vuoi.",
-  //   immagine: "foto/nome-foto.jpg",   // facoltativa
+  //   immagine: "nome-foto.jpg",   // facoltativa
   //   link: "https://..."               // facoltativo
   // },
 ];
