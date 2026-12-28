@@ -43,9 +43,7 @@ if (lista) {
         el('a', 'GitHub', p).href = r.html_url;
         el('a', 'Info', p).href = 'contatti.html';
       }))
-    .catch(() => {
-      el('a', 'Vedi tutti i progetti su GitHub', el('p', '', lista)).href = `https://github.com/${UTENTE}?tab=repositories`;
-    });
+    .catch(() => {});
 }
 function sendMail(e) {
   e.preventDefault();
