@@ -16,35 +16,6 @@ if (box && typeof POST !== 'undefined' && POST.length) {
     if (p.link) el('a', 'Apri il link', a).href = p.link;
   });
 }
-// PROGETTI AUTOMATICI: ogni repository pubblico diventa una scheda.
-const UTENTE = 'piecimino';
-const ESCLUDI = ['piecimino', 'pietro-cimino', 'piecimino.github.io', 'prova'];
-const lista = document.getElementById('lista-progetti');
-if (lista) {
-  const nome = url => url.replace(/\/$/, '').split('/').pop().toLowerCase();
-  const presenti = [...lista.querySelectorAll('.project a')].map(a => nome(a.href));
-  fetch(`https://api.github.com/users/${UTENTE}/repos?sort=pushed&per_page=100`)
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(repos => repos
-      .filter(r => !r.fork && !presenti.includes(r.name.toLowerCase()) && !ESCLUDI.includes(r.name.toLowerCase()))
-      .forEach(r => {
-        const card = el('article', '', lista);
-        card.className = 'project';
-        const img = el('img', '', card);
-        img.alt = 'Anteprima di ' + r.name;
-        img.loading = 'lazy';
-        img.onerror = () => { img.onerror = null; img.src = `https://opengraph.githubassets.com/1/${r.full_name}`; };
-        img.src = `https://raw.githubusercontent.com/${r.full_name}/${r.default_branch}/screenshot.png`;
-        const testo = el('div', '', card);
-        el('h2', r.name.replace(/[-_]/g, ' '), testo);
-        el('p', r.description || 'Il codice e i dettagli del progetto sono su GitHub.', testo);
-        const p = el('p', '', testo);
-        p.className = 'links';
-        el('a', 'GitHub', p).href = r.html_url;
-        el('a', 'Info', p).href = 'contatti.html';
-      }))
-    .catch(() => {});
-}
 function sendMail(e) {
   e.preventDefault();
   const v = id => document.getElementById(id).value;
