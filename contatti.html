@@ -85,13 +85,16 @@ dialog{margin:auto;max-width:min(440px,92vw);background:var(--panel);color:var(-
 dialog::backdrop{background:rgba(5,10,16,.75)}
 dialog p{color:var(--soft);margin-bottom:1.5rem}
 @media(max-width:700px){.project{grid-template-columns:1fr}.project:nth-child(even) img{order:0}}
+.form-titolo{text-align:center}
+form[onsubmit] button{display:block;margin:0 auto}
 </style>
 </head>
 <body>
 <header class="top wrap"><a class="logo" href="index.html">Pietro Cimino</a><nav><a href="index.html">Home</a><a href="chi-sono.html">Chi sono</a><a href="curriculum.html">Curriculum</a><a href="progetti.html">Progetti</a><a href="bacheca.html">Bacheca</a><a href="contatti.html" aria-current="page">Contatti</a></nav></header>
 <main>
 <div class="wrap intro"><h1>Contatti</h1><p>Per lavoro, collaborazioni o assistenza informatica.</p></div>
-<section class="wrap two"><dl><dt>Email</dt><dd><a href="mailto:pietrocimino3@gmail.com">pietrocimino3@gmail.com</a></dd><dt>Telefono</dt><dd><a href="tel:+393892347941">+39 389 2347941</a></dd><dt>Dove sono</dt><dd>Corigliano-Rossano (CS), Calabria</dd></dl><form onsubmit="sendMail(event)">
+<section class="wrap two"><dl><dt>Email</dt><dd><a href="mailto:pietrocimino3@gmail.com">pietrocimino3@gmail.com</a></dd><dt>Telefono</dt><dd><a href="tel:+393892347941">+39 389 2347941</a></dd><dt>Dove sono</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Corigliano-Rossano+CS" target="_blank" rel="noopener">Corigliano-Rossano (CS), Calabria</a></dd></dl><form onsubmit="sendMail(event)">
+<h2 class="form-titolo">Invia un messaggio</h2>
                             <div class="form-group">
                                 <label for="nome">Nome</label><input type="text" id="nome" name="nome" required>
                             </div>
@@ -104,7 +107,7 @@ dialog p{color:var(--soft);margin-bottom:1.5rem}
                             <div class="form-group">
                                 <label for="messaggio">Messaggio</label><textarea id="messaggio" name="messaggio" rows="5" required></textarea>
                             </div>
-                            <button type="submit" class="btn btn-primary">Invia Messaggio</button>
+                            <button type="submit" class="btn btn-primary">Invia</button>
                         </form></section>
 </main>
 <footer class="wrap"><p>© 2026 Pietro Cimino</p><p class="links"><a href="https://www.linkedin.com/in/pietro-cimino-897241180/">LinkedIn</a> <a href="https://github.com/piecimino">GitHub</a> <a href="https://www.instagram.com/piecimino/">Instagram</a> <a href="https://www.facebook.com/pietro.cimino.56">Facebook</a></p></footer>
