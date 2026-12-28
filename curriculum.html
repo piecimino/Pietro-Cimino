@@ -85,6 +85,21 @@ dialog{margin:auto;max-width:min(440px,92vw);background:var(--panel);color:var(-
 dialog::backdrop{background:rgba(5,10,16,.75)}
 dialog p{color:var(--soft);margin-bottom:1.5rem}
 @media(max-width:700px){.project{grid-template-columns:1fr}.project:nth-child(even) img{order:0}}
+.timeline{position:relative;padding-left:2rem}
+.timeline::before{content:'';position:absolute;left:6px;top:.5rem;bottom:0;width:2px;background:var(--line)}
+.timeline-item{position:relative;background:none;padding:0;border-radius:0;margin-bottom:2.25rem}
+.timeline-item::before{content:'';position:absolute;left:-2rem;top:.4rem;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px var(--bg)}
+.timeline-date{color:var(--acc);font-weight:600;margin-bottom:.5rem}
+.timeline-content{background:var(--panel);border-radius:1rem;padding:1.25rem 1.5rem}
+.altro{text-align:center;margin-top:3rem}
+.resume-extra{grid-template-columns:repeat(6,1fr);align-items:stretch;margin-top:1.5rem}
+.extra-box{grid-column:span 2}
+.extra-box:nth-child(4){grid-column:1/-1}
+.extra-box:nth-child(4) ul{columns:2 280px;column-gap:3rem}
+.extra-box:nth-child(n+5){grid-column:span 3}
+.extra-box h3{font-size:1.25rem;border-bottom:1px solid var(--line);padding-bottom:.75rem}
+.extra-box li{margin-bottom:.4rem;break-inside:avoid}
+@media(max-width:800px){.resume-extra .extra-box{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -192,7 +207,8 @@ dialog p{color:var(--soft);margin-bottom:1.5rem}
                         </div>
                     </div>
                 </div>
-                <div class="resume-extra">
+                <h2 class="altro">Competenze e altro</h2>
+<div class="resume-extra">
                     <article class="extra-box">
                         <h3>Lingue</h3>
                         <ul>
