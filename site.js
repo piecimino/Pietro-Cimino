@@ -38,10 +38,10 @@ if (lista) {
         const testo = el('div', '', card);
         el('h2', r.name.replace(/[-_]/g, ' '), testo);
         el('p', r.description || 'Il codice e i dettagli del progetto sono su GitHub.', testo);
-        el('p', [r.language, ...(r.topics || [])].filter(Boolean).join(', '), testo).className = 'tech';
         const p = el('p', '', testo);
         p.className = 'links';
-        el('a', 'Codice su GitHub', p).href = r.html_url;
+        el('a', 'GitHub', p).href = r.html_url;
+        el('a', 'Info', p).href = 'contatti.html';
       }))
     .catch(() => {
       el('a', 'Vedi tutti i progetti su GitHub', el('p', '', lista)).href = `https://github.com/${UTENTE}?tab=repositories`;
